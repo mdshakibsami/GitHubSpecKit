@@ -1,4 +1,5 @@
 <!-- SPECKIT START -->
-For additional context about technologies to be used, project structure,
-shell commands, and other important information, read the current plan
+Plan: specs/001-mvp-rss-reader/plan.md
+
+This plan contains the implementation summary, technical context, data model, quickstart, and API contract for the MVP RSS Reader feature.
 <!-- SPECKIT END -->
