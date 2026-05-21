@@ -1,0 +1,12 @@
+{
+  "name": "rssreader",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:dev --prefix backend\" \"npm:dev --prefix frontend\"",
+    "start": "concurrently \"npm:start --prefix backend\" \"npm:preview --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
